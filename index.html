@@ -116,7 +116,7 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
    <div class="registerbox">
     <div><div class="eyebrow" style="color:#3159ed">AXIS STARS • РЕГИСТРАЦИЯ</div><h2>Готов выйти на арену?</h2><p class="muted">Заполни заявку на участие в турнире 27 декабря. Если у тебя уже есть команда — укажи её название. Если нет — выбери индивидуальную регистрацию.</p></div>
     <div>
-     <form id="registration">
+     <form id="registration" action="https://formspree.io/f/mwlbaqgr" method="POST">
       <div class="formgrid">
        <div class="field"><label for="player">Игровой ник</label><input id="player" name="player" maxlength="24" placeholder="Твой ник в Brawl Stars" required></div>
        <div class="field"><label for="age">Возраст</label><input id="age" name="age" type="number" min="12" max="20" placeholder="12–20" required></div>
@@ -127,7 +127,7 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
       </div>
      </form>
      <div class="success" id="success" role="status"></div>
-     <p class="formnote">Демонстрационная форма: заявка сохраняется только в этом браузере и не отправляется организаторам. Для реального приёма заявок подключи ссылку на форму организаторов или сервер.</p>
+     <p class="formnote">Данные заявки передаются через Formspree организаторам AXIS STARS для регистрации на турнир и связи с участником.</p>
     </div>
    </div>
   </section>
@@ -164,17 +164,29 @@ const teamField=document.getElementById('teamField');
 const teamInput=document.getElementById('team');
 function updateTeam(){const solo=participation.value==='solo';teamField.style.display=solo?'none':'grid';teamInput.required=!solo}
 participation.addEventListener('change',updateTeam);updateTeam();
-document.getElementById('registration').addEventListener('submit',e=>{
+const registration=document.getElementById('registration');
+registration.addEventListener('submit',async e=>{
  e.preventDefault();
- const data=Object.fromEntries(new FormData(e.target).entries());
- if(Number(data.age)<12||Number(data.age)>20){document.getElementById('age').setCustomValidity('Возраст участников — от 12 до 20 лет');document.getElementById('age').reportValidity();return}
- document.getElementById('age').setCustomValidity('');
- const saved=JSON.parse(localStorage.getItem('axisStarsDemoApplications')||'[]');
- saved.push({...data,createdAt:new Date().toISOString()});
- localStorage.setItem('axisStarsDemoApplications',JSON.stringify(saved));
+ const button=registration.querySelector('button[type="submit"]');
  const box=document.getElementById('success');
- box.textContent='Заявка сохранена в этом браузере. Не забудь отправить её организаторам через официальную форму регистрации.';
- box.style.display='block';e.target.reset();updateTeam();
+ const data=new FormData(registration);
+ data.set('participation',participation.value==='solo'?'Индивидуально, нужна команда':'Есть команда');
+ if(participation.value==='solo') data.delete('team');
+ box.style.display='none';
+ button.disabled=true;
+ button.textContent='Отправляем…';
+ try{
+  const response=await fetch(registration.action,{method:'POST',body:data,headers:{Accept:'application/json'}});
+  if(!response.ok) throw new Error('Submission failed');
+  box.style.background='#e7f8ef';box.style.color='#137b4b';
+  box.textContent='Заявка отправлена организаторам AXIS STARS.';
+  registration.reset();updateTeam();
+ }catch(error){
+  box.style.background='#fff0ef';box.style.color='#a32920';
+  box.textContent='Не удалось отправить заявку. Проверь соединение и попробуй ещё раз.';
+ }finally{
+  box.style.display='block';button.disabled=false;button.textContent='Отправить заявку';
+ }
 });
 </script>
 </body>
