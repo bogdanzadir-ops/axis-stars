@@ -1,25 +1,181 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#20283e"><title>AXIS STARS — Brawl Stars в Комрате</title>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#20283e">
+<title>AXIS STARS — Турнир Brawl Stars в Комрате</title>
 <style>
-:root{--nav:#30394f;--ink:#17213a;--muted:#68738a;--blue:#3159ed;--yellow:#ffc21e;--paper:#f4f6fc}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:var(--ink);background:var(--paper)}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.top{height:68px;background:var(--nav);color:white;display:flex;align-items:center;position:sticky;top:0;z-index:5}.nav{width:min(1200px,94%);margin:auto;display:flex;align-items:center;gap:30px}.brand{font-weight:1000;display:flex;align-items:center;gap:9px;white-space:nowrap}.logo{background:linear-gradient(140deg,#ffdf45,#ff9d21);color:#20283e;border:2px solid #15182a;border-radius:10px;padding:8px;font-weight:1000}nav{display:flex;gap:24px;font-size:.85rem;font-weight:900}nav a{padding:23px 0;border-bottom:4px solid transparent}nav a:hover{border-color:var(--yellow)}.login{margin-left:auto;background:#3159ed;color:white;border:0;border-radius:9px;padding:11px 18px;font-weight:900;cursor:pointer}.hero{color:white;padding:48px 3% 75px;background:radial-gradient(circle at 15% 20%,#ffffff20 0 2px,transparent 3px),radial-gradient(circle at 82% 25%,#ffffff20 0 2px,transparent 3px),linear-gradient(135deg,#2439ad,#345ff0 55%,#8731df);background-size:28px 28px,34px 34px,auto}.intro{text-align:center;max-width:800px;margin:auto}.eyebrow{font-size:.76rem;font-weight:1000;letter-spacing:2px;color:#ffe16b}h1{font-size:clamp(2.8rem,7vw,5.4rem);line-height:.95;margin:12px 0;font-weight:1000;letter-spacing:-2px;text-shadow:4px 5px #171a2d}.intro p{line-height:1.6;color:#f1f2ff;font-weight:650}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,4vw,55px);max-width:1120px;margin:35px auto 0}.card{min-height:220px;padding:23px;border:3px solid #15182a;box-shadow:0 8px #1115;background:linear-gradient(145deg,#9a2bef,#7625d0);transform:rotate(-1deg);display:flex;flex-direction:column;justify-content:space-between}.card:nth-child(2){background:linear-gradient(145deg,#3b68f2,#2448ce);transform:rotate(1deg)}.card:nth-child(3){background:linear-gradient(145deg,#ffd02e,#ffae19);color:#17182a;transform:rotate(-.7deg)}.card h2{text-align:center;font-size:1.35rem;font-style:italic;margin:0 0 12px}.card p{font-weight:800;line-height:1.5;margin:0}.card small{margin-top:18px;font-weight:750}.cta{display:block;background:#3159ed;color:white;border:3px solid #17182c;text-align:center;padding:11px;font-weight:1000;margin-top:18px}.layout{width:min(1200px,94%);margin:-24px auto 0;position:relative;display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:20px;align-items:start}.panel,.activity{border-radius:17px;padding:22px;margin-bottom:20px;box-shadow:0 10px 30px #26375c0d}.panel{background:white;border:1px solid #e4e8f1}.activity{background:#30394f;color:white}.activity .muted{color:#b7c0d3}.heading{font-size:1.4rem;font-weight:1000;margin:0 0 7px}.muted{color:var(--muted);font-size:.9rem;line-height:1.55}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:17px}.fact{background:#1c2340;color:white;border-radius:12px;padding:16px;min-height:110px}.fact.gold{background:var(--yellow);color:#17182a}.fact label{font-size:.72rem;color:#ffd43f;font-weight:900}.fact.gold label{color:#3b2a11}.fact strong{display:block;font-size:1.15rem;margin:6px 0}.fact p{font-size:.8rem;line-height:1.4;margin:0;color:#e0e4f0}.fact.gold p{color:#30233c}.activity h2{margin:0 0 6px}.item{display:flex;gap:10px;padding:14px 0;border-top:1px solid #ffffff20;align-items:flex-start}.ico{background:#ffffff16;border-radius:9px;padding:9px}.item b{font-size:.86rem}.item small{display:block;color:#b7c0d3;margin-top:4px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:15px}.tile,.rule{background:#f5f7fc;border-radius:12px;padding:15px}.tile p,.rule p{color:var(--muted);font-size:.84rem;line-height:1.45;margin:5px 0 0}.rules{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:14px}.register{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}.register h2{font-size:1.8rem;margin:0 0 8px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:.82rem;font-weight:850}.field input,.field select{padding:12px;border:1px solid #dce2ed;border-radius:9px;background:#fbfcff;width:100%}.primary{background:#3159ed;color:white;border:0;border-radius:9px;padding:12px;font-weight:900;cursor:pointer}.note{font-size:.76rem;color:#7a8498;line-height:1.5}.success{display:none;padding:12px;background:#e7f8ef;color:#137b4b;border-radius:9px;margin-top:10px}footer{background:#20283e;color:#bdc6d8;padding:25px 3%;font-size:.82rem}footer div{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:850px){.layout{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,1fr)}.cards{gap:14px}.card{padding:17px;min-height:220px}.register{grid-template-columns:1fr}}@media(max-width:600px){.nav{gap:12px}.brand{font-size:.86rem}nav{gap:10px;font-size:.7rem}nav a{padding:24px 0}.cards{grid-template-columns:1fr;max-width:390px}.card{min-height:175px;transform:none!important}.hero{padding-top:35px}.panel,.activity{padding:17px}.three,.rules,.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.facts{grid-template-columns:1fr 1fr}}@media(max-width:380px){nav{gap:6px}.facts{grid-template-columns:1fr}}
-</style></head><body>
-<header class="top"><div class="nav"><a class="brand" href="#"><span class="logo">AX</span> AXIS STARS</a><nav><a href="#tournament">ТУРНИР</a><a href="#about">О НАС</a><a href="#rules">ПРАВИЛА</a></nav><button class="login" onclick="document.querySelector('#register').scrollIntoView({behavior:'smooth'})">Регистрация</button></div></header>
-<section class="hero"><div class="intro"><div class="eyebrow">КОМРАТ • 27 ДЕКАБРЯ • УЧАСТИЕ БЕСПЛАТНО</div><h1>AXIS STARS</h1><p>Турнир Brawl Stars в Комрате! Собери команду из трёх игроков, выходи на арену и сражайся за приз <b>$100</b> для команды-победителя.</p></div><div class="cards"><article class="card"><div><h2>УЧАСТВУЙ</h2><p>Регистрация открыта для игроков от 12 до 20 лет. Участие полностью бесплатное.</p></div><small>27 декабря · начало в 11:00</small></article><article class="card"><div><h2>СОРЕВНУЙСЯ</h2><p>Формат 3 на 3. Матч проходит до двух побед — покажи командную игру!</p></div><small>AXIS центр, Комрат</small></article><article class="card"><div><h2>НЕТ КОМАНДЫ?</h2><p>Можно зарегистрироваться одному — организаторы соберут команду из одиночных игроков.</p><a class="cta" href="#register">ЗАРЕГИСТРИРОВАТЬСЯ</a></div></article></div></section>
-<div class="layout"><main>
-<section class="panel" id="tournament"><h2 class="heading">Информация о турнире</h2><p class="muted">Всё самое важное перед регистрацией</p><div class="facts">
-<div class="fact"><label>📅 КОГДА</label><strong>27 декабря</strong><p>Воскресенье, начало в 11:00</p></div>
-<div class="fact"><label>📍 ГДЕ</label><strong>AXIS центр</strong><p>Комрат</p></div>
-<div class="fact"><label>🎮 ИГРА</label><strong>3 на 3</strong><p>Brawl Stars · матч до двух побед</p></div>
-<div class="fact"><label>👥 ВОЗРАСТ</label><strong>12–20 лет</strong><p>Участие бесплатное</p></div>
-<div class="fact"><label>🤝 НЕТ КОМАНДЫ?</label><strong>Можно одному</strong><p>Организаторы помогут найти команду</p></div>
-<div class="fact gold"><label>🏆 ПРИЗ</label><strong style="font-size:2rem">$100</strong><p>Команде-победителю</p></div></div></section>
-<section class="panel" id="about"><h2 class="heading">О турнире AXIS STARS</h2><p class="muted">AXIS STARS — турнир по Brawl Stars в AXIS центре города Комрат. Собирай команду из трёх игроков или приходи один: организаторы помогут объединить одиночных участников. Участие бесплатное, а команда-победитель получит приз $100.</p><div class="three"><div class="tile"><b>⚡ Динамичные матчи</b><p>Командный формат 3 на 3 в Brawl Stars.</p></div><div class="tile"><b>🙌 Можно одному</b><p>Нет команды — зарегистрируйся самостоятельно.</p></div><div class="tile"><b>🏆 Приз победителям</b><p>$100 команде, которая выиграет турнир.</p></div></div></section>
-<section class="panel" id="rules"><h2 class="heading">Условия участия</h2><div class="rules"><div class="rule"><b>Возраст</b><p>К участию допускаются игроки от 12 до 20 лет.</p></div><div class="rule"><b>Стоимость</b><p>Участие в турнире бесплатное.</p></div><div class="rule"><b>Формат</b><p>Команды 3 на 3. Матч играется до двух побед.</p></div><div class="rule"><b>Без команды</b><p>Можно подать индивидуальную заявку — организаторы соберут команду.</p></div></div></section>
-<section class="panel" id="register"><div class="register"><div><div class="eyebrow" style="color:#3159ed">AXIS STARS • РЕГИСТРАЦИЯ</div><h2>Готов выйти на арену?</h2><p class="muted">Заполни заявку на участие. Если у тебя уже есть команда — укажи её название. Если нет — выбери индивидуальную регистрацию.</p></div><div><form id="form"><div class="formgrid"><div class="field"><label>Игровой ник</label><input name="player" maxlength="24" placeholder="Ник в Brawl Stars" required></div><div class="field"><label>Возраст</label><input name="age" type="number" min="12" max="20" placeholder="12–20" required></div><div class="field full"><label>Как участвуешь?</label><select name="type" id="type"><option value="team">У меня есть команда</option><option value="solo">Я один — нужна команда</option></select></div><div class="field full" id="teamwrap"><label>Название команды</label><input name="team" id="team" maxlength="40" placeholder="Название команды"></div><div class="field full"><label>Контакт для связи</label><input name="contact" maxlength="60" placeholder="Telegram или другой контакт" required></div><div class="field full"><button class="primary" type="submit">Отправить заявку</button></div></div></form><div class="success" id="success"></div><p class="note">Форма демонстрационная: заявка сохраняется только в этом браузере и не отправляется организаторам. Для реального приёма заявок подключи сервер или форму организаторов.</p></div></div></section>
-</main><aside class="activity"><h2>AXIS STARS</h2><p class="muted">Главное о событии</p><div class="item"><span class="ico">📅</span><div><b>27 декабря, воскресенье</b><small>Начало в 11:00</small></div></div><div class="item"><span class="ico">📍</span><div><b>AXIS центр</b><small>Комрат</small></div></div><div class="item"><span class="ico">🏆</span><div><b>Приз — $100</b><small>Команде-победителю</small></div></div><div class="item"><span class="ico">🎮</span><div><b>Brawl Stars 3 на 3</b><small>Матч до двух побед</small></div></div><div class="item"><span class="ico">🆓</span><div><b>Бесплатное участие</b><small>Возраст 12–20 лет</small></div></div></aside></div>
-<footer><div><span>© 2026 AXIS STARS · Турнир Brawl Stars в Комрате</span><span>Фанатский турнир, не связан с Supercell.</span></div></footer>
+:root{--nav:#20283e;--ink:#17213a;--muted:#68738a;--blue:#3159ed;--yellow:#ffc21e;--purple:#8d27ed;--paper:#f4f6fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}
+.topbar{height:68px;background:#30394f;color:white;display:flex;align-items:center;position:sticky;top:0;z-index:20;box-shadow:0 5px 20px #1114}
+.navinner{width:min(1400px,94%);margin:auto;display:flex;align-items:center;gap:32px}
+.brand{font-weight:1000;font-size:1.1rem;letter-spacing:-.5px;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.brandmark{width:37px;height:37px;border-radius:10px;background:linear-gradient(140deg,#ffdb45,#ff9c21);display:grid;place-items:center;color:#20283e;font-weight:1000;border:2px solid #14182a;box-shadow:0 3px 0 #15192b}
+nav{display:flex;align-items:center;gap:25px;font-size:.87rem;font-weight:900;color:#d7dced}nav a{height:68px;display:grid;place-items:center;border-bottom:4px solid transparent;padding-top:4px}nav a:hover,nav a.active{color:white;border-color:var(--yellow)}
+.rightnav{margin-left:auto}.loginbtn,.primary{border:0;border-radius:9px;background:#3159ed;color:white;padding:12px 20px;font-weight:950;cursor:pointer;box-shadow:0 4px 0 #1937a9;transition:.18s}.loginbtn:hover,.primary:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.hero{background:radial-gradient(circle at 18% 12%,#ffffff20 0 2px,transparent 3px),radial-gradient(circle at 80% 30%,#ffffff1c 0 2px,transparent 3px),linear-gradient(140deg,#2439ad 0%,#345ff0 48%,#8731df 100%);background-size:28px 28px,34px 34px,auto;position:relative;overflow:hidden;padding:45px 0 70px;color:white}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 50%,#ffffff08 0deg 7deg,transparent 7deg 15deg);mask-image:linear-gradient(#000,transparent 80%)}
+.hero-inner{width:min(1400px,94%);margin:auto;position:relative;z-index:1}
+.heroheading{text-align:center;margin:0 auto 35px;max-width:850px}
+.eyebrow{font-size:.78rem;font-weight:1000;letter-spacing:2px;color:#ffe16b}
+h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:.95;margin:12px 0;font-weight:1000;letter-spacing:-2.5px;text-shadow:4px 5px 0 #171a2d}
+.heroheading p{font-weight:650;font-size:1.05rem;line-height:1.55;margin:14px auto 0;max-width:690px;color:#f1f2ff}
+.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,4vw,62px);max-width:1170px;margin:0 auto}
+.feature{min-height:245px;padding:23px;border:3px solid #15182a;box-shadow:0 8px 0 #1115;transform:rotate(-1.3deg);display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#9a2bef,#7625d0)}
+.feature:nth-child(2){background:linear-gradient(145deg,#3b68f2,#2448ce);transform:rotate(1deg)}
+.feature:nth-child(3){background:linear-gradient(145deg,#ffd02e,#ffae19);transform:rotate(-.7deg);color:#16182b}
+.feature h2{font-size:1.45rem;text-align:center;margin:0 0 14px;font-weight:1000;font-style:italic;text-shadow:0 2px 1px #0007}
+.feature:nth-child(3) h2{ text-shadow:none}
+.feature p{font-weight:800;line-height:1.45;font-size:.94rem;margin:0}
+.feature small{font-weight:750;color:#f3eaff;line-height:1.4;margin-top:18px}.feature:nth-child(3) small{color:#30233c}
+.featurebtn{display:block;text-align:center;background:#3159ed;border:3px solid #17182c;box-shadow:0 5px 0 #15172a;color:white;padding:12px;font-weight:1000;margin-top:20px}
+.content{width:min(1400px,94%);margin:-24px auto 0;position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
+.panel{background:white;border:1px solid #e4e8f1;border-radius:17px;box-shadow:0 10px 30px #26375c0d;padding:23px;margin-bottom:20px}
+.panelhead{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px}
+h2.section{font-size:1.45rem;margin:0;font-weight:1000}.muted{color:var(--muted);font-size:.91rem;line-height:1.55}
+.status{font-size:.72rem;font-weight:950;background:#e6f8ef;color:#148653;padding:7px 10px;border-radius:30px;white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.fact{background:#1c2340;color:white;border-radius:13px;padding:17px;min-height:116px;box-shadow:0 4px 0 #0f1428}
+.fact.highlight{background:#ffc21e;color:#17182a}.fact .label{font-size:.76rem;color:#ffd43f;font-weight:900}.fact.highlight .label{color:#3b2a11}
+.fact strong{display:block;font-size:1.15rem;font-weight:1000;margin:5px 0}.fact p{font-size:.82rem;line-height:1.4;margin:0;color:#e0e4f0}.fact.highlight p{color:#30233c}
+.activity{background:#30394f;color:white;border-radius:17px;padding:21px;box-shadow:0 10px 30px #18233e2b}
+.activity h2{font-size:1.2rem;margin:0 0 5px}.activity .muted{color:#b7c0d3}.activityitem{padding:14px 0;border-top:1px solid #ffffff18;display:flex;gap:11px;align-items:flex-start}
+.activityitem:first-of-type{margin-top:12px}.activityicon{width:38px;height:38px;border-radius:10px;background:#ffffff14;display:grid;place-items:center;flex:0 0 38px}
+.activityitem b{display:block;font-size:.84rem;line-height:1.35}.activityitem small{display:block;color:#aeb8cd;margin-top:4px}
+.aboutgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.aboutbox{background:#f5f7fc;border-radius:12px;padding:16px}.aboutbox b{display:block;margin-bottom:5px}.aboutbox p{font-size:.84rem;color:var(--muted);line-height:1.45;margin:0}
+.registerbox{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:start}.registerbox h2{font-size:1.8rem;margin:0 0 10px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:.82rem;font-weight:850;color:#46516a}.field input,.field select{width:100%;border:1px solid #dce2ed;border-radius:9px;padding:12px;background:#fbfcff;color:#17213a;outline:0}.field input:focus,.field select:focus{border-color:#3159ed;box-shadow:0 0 0 3px #3159ed18}.formnote{font-size:.77rem;color:#7a8498;line-height:1.5}.success{display:none;padding:12px;background:#e7f8ef;color:#137b4b;border-radius:9px;font-weight:800;margin-top:12px}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:12px}.rule{background:#f5f7fc;padding:15px;border-radius:12px}.rule b{display:block;margin-bottom:5px}.rule p{margin:0;color:var(--muted);font-size:.85rem;line-height:1.45}
+footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-size:.83rem}footer .footinner{width:min(1400px,100%);margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.modal{position:fixed;inset:0;background:#10182bc9;display:none;place-items:center;padding:18px;z-index:50}.modal.open{display:grid}.modalcard{width:min(430px,100%);background:white;border-radius:17px;padding:25px;position:relative}.close{position:absolute;right:16px;top:12px;border:0;background:#edf0f6;border-radius:8px;padding:5px 10px;cursor:pointer}.modalcard h2{margin:0 0 6px}.modalcard form{display:grid;gap:12px;margin-top:18px}
+@media(max-width:900px){.content{grid-template-columns:1fr}.activity{order:2}.featuregrid{gap:15px}.feature{min-height:230px;padding:18px}.feature h2{font-size:1.15rem}.facts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.navinner{gap:12px}.brand{font-size:.9rem}nav{gap:12px;font-size:.72rem}nav a{height:62px}.loginbtn{margin-left:auto;padding:10px 12px}.hero{padding:36px 0 60px}.featuregrid{grid-template-columns:1fr;max-width:390px}.feature{min-height:185px;transform:none!important}.heroheading p{font-size:.94rem}.content{margin-top:-18px}.panel{padding:17px}.facts{grid-template-columns:1fr 1fr}.aboutgrid{grid-template-columns:1fr}.registerbox{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.rules{grid-template-columns:1fr}}
+@media(max-width:390px){nav{gap:8px}.brandmark{width:31px;height:31px}.brand{font-size:.8rem}.facts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="navinner">
+  <a class="brand" href="#"><span class="brandmark">AX</span><span>AXIS STARS</span></a>
+  <nav><a class="active" href="#tournament">ТУРНИР</a><a href="#about">О НАС</a><a href="#rules">ПРАВИЛА</a></nav>
+  <div class="rightnav"><button class="loginbtn" id="openLogin">Войти</button></div>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="hero-inner">
+  <div class="heroheading">
+   <div class="eyebrow">КОМРАТ • 27 ДЕКАБРЯ • УЧАСТИЕ БЕСПЛАТНО</div>
+   <h1>AXIS STARS</h1>
+   <p>Турнир Brawl Stars в Комрате! Собери команду из трёх игроков, выходи на арену и сражайся за приз <b>$100</b> для команды-победителя.</p>
+  </div>
+  <div class="featuregrid">
+   <article class="feature"><div><h2>УЧАСТВУЙ</h2><p>Регистрация открыта для игроков от 12 до 20 лет. Участие полностью бесплатное.</p></div><small>27 декабря · начало в 11:00</small></article>
+   <article class="feature"><div><h2>СОРЕВНУЙСЯ</h2><p>Формат 3 на 3. Матч проходит до двух побед — покажи командную игру!</p></div><small>Место проведения: AXIS центр, Комрат</small></article>
+   <article class="feature"><div><h2>НЕТ КОМАНДЫ?</h2><p>Можно зарегистрироваться одному — организаторы соберут команду из одиночных игроков.</p><a class="featurebtn" href="#register">ЗАРЕГИСТРИРОВАТЬСЯ</a></article>
+  </div>
+ </div>
+</section>
+
+<div class="content">
+ <main>
+  <section class="panel" id="tournament">
+   <div class="panelhead"><div><h2 class="section">Информация о турнире</h2><div class="muted">Всё самое важное перед регистрацией</div></div><span class="status">УЧАСТИЕ БЕСПЛАТНО</span></div>
+   <div class="facts">
+    <div class="fact"><div class="label">📅 КОГДА</div><strong>27 декабря</strong><p>Воскресенье, начало в 11:00</p></div>
+    <div class="fact"><div class="label">📍 ГДЕ</div><strong>AXIS центр</strong><p>Комрат</p></div>
+    <div class="fact"><div class="label">🎮 ИГРА</div><strong>3 на 3</strong><p>Brawl Stars · матч до двух побед</p></div>
+    <div class="fact"><div class="label">👥 КТО МОЖЕТ ИГРАТЬ</div><strong>12–20 лет</strong><p>Участие бесплатное</p></div>
+    <div class="fact"><div class="label">🤝 НЕТ КОМАНДЫ?</div><strong>Можно одному</strong><p>Соберём команду из одиночных игроков</p></div>
+    <div class="fact highlight"><div class="label">🏆 ПРИЗ</div><strong style="font-size:2rem">$100</strong><p>Команде-победителю</p></div>
+   </div>
+  </section>
+
+  <section class="panel" id="about">
+   <h2 class="section" style="margin-bottom:8px">О турнире AXIS STARS</h2>
+   <p class="muted">AXIS STARS — турнир по Brawl Stars, который проходит в Комрате в AXIS центре. Собирай команду из трёх игроков или приходи один: если у тебя нет команды, организаторы помогут объединить одиночных участников. Участие бесплатное, а команда-победитель получит приз $100.</p>
+   <div class="aboutgrid">
+    <div class="aboutbox"><b>⚡ Динамичные матчи</b><p>Командный формат 3 на 3 в Brawl Stars.</p></div>
+    <div class="aboutbox"><b>🙌 Можно одному</b><p>Нет команды — зарегистрируйся самостоятельно.</p></div>
+    <div class="aboutbox"><b>🏆 Приз победителям</b><p>$100 команде, которая выиграет турнир.</p></div>
+   </div>
+  </section>
+
+  <section class="panel" id="rules">
+   <h2 class="section" style="margin-bottom:13px">Условия участия</h2>
+   <div class="rules">
+    <div class="rule"><b>Возраст</b><p>К участию допускаются игроки от 12 до 20 лет.</p></div>
+    <div class="rule"><b>Стоимость</b><p>Участие в турнире бесплатное.</p></div>
+    <div class="rule"><b>Формат</b><p>Команды 3 на 3. Матч играется до двух побед.</p></div>
+    <div class="rule"><b>Без команды</b><p>Можно подать индивидуальную заявку — организаторы соберут команду из одиночных игроков.</p></div>
+   </div>
+  </section>
+
+  <section class="panel" id="register">
+   <div class="registerbox">
+    <div><div class="eyebrow" style="color:#3159ed">AXIS STARS • РЕГИСТРАЦИЯ</div><h2>Готов выйти на арену?</h2><p class="muted">Заполни заявку на участие в турнире 27 декабря. Если у тебя уже есть команда — укажи её название. Если нет — выбери индивидуальную регистрацию.</p></div>
+    <div>
+     <form id="registration">
+      <div class="formgrid">
+       <div class="field"><label for="player">Игровой ник</label><input id="player" name="player" maxlength="24" placeholder="Твой ник в Brawl Stars" required></div>
+       <div class="field"><label for="age">Возраст</label><input id="age" name="age" type="number" min="12" max="20" placeholder="12–20" required></div>
+       <div class="field full"><label for="participation">Как участвуешь?</label><select id="participation" name="participation"><option value="team">У меня есть команда</option><option value="solo">Я один — нужна команда</option></select></div>
+       <div class="field full" id="teamField"><label for="team">Название команды</label><input id="team" name="team" maxlength="40" placeholder="Название команды"></div>
+       <div class="field full"><label for="contact">Контакт для связи</label><input id="contact" name="contact" maxlength="60" placeholder="Telegram или другой контакт" required></div>
+       <div class="field full"><button class="primary" type="submit">Отправить заявку</button></div>
+      </div>
+     </form>
+     <div class="success" id="success" role="status"></div>
+     <p class="formnote">Демонстрационная форма: заявка сохраняется только в этом браузере и не отправляется организаторам. Для реального приёма заявок подключи ссылку на форму организаторов или сервер.</p>
+    </div>
+   </div>
+  </section>
+ </main>
+
+ <aside class="activity">
+  <h2>AXIS STARS</h2><div class="muted">Главное о событии</div>
+  <div class="activityitem"><div class="activityicon">📅</div><div><b>27 декабря, воскресенье</b><small>Начало в 11:00</small></div></div>
+  <div class="activityitem"><div class="activityicon">📍</div><div><b>AXIS центр</b><small>Комрат</small></div></div>
+  <div class="activityitem"><div class="activityicon">🏆</div><div><b>Приз — $100</b><small>Команде-победителю</small></div></div>
+  <div class="activityitem"><div class="activityicon">🎮</div><div><b>Brawl Stars 3 на 3</b><small>Матч до двух побед</small></div></div>
+  <div class="activityitem"><div class="activityicon">🆓</div><div><b>Бесплатное участие</b><small>Возраст 12–20 лет</small></div></div>
+ </aside>
+</div>
+
+<footer><div class="footinner"><span>© 2026 AXIS STARS · Турнир Brawl Stars в Комрате</span><span>Турнир не связан с Supercell.</span></div></footer>
+
+<div class="modal" id="loginModal" aria-hidden="true">
+ <div class="modalcard">
+  <button class="close" id="closeLogin" aria-label="Закрыть">✕</button>
+  <h2>Вход участника</h2><p class="muted">На этом сайте регистрация аккаунтов не подключена.</p>
+  <p class="formnote">Чтобы записаться на турнир, используй форму «Зарегистрироваться» на странице.</p>
+  <button class="primary" id="goRegister" style="width:100%;margin-top:12px">Перейти к регистрации</button>
+ </div>
+</div>
 <script>
-const type=document.querySelector('#type'),team=document.querySelector('#team'),wrap=document.querySelector('#teamwrap');function teamToggle(){wrap.style.display=type.value==='solo'?'none':'grid';team.required=type.value!=='solo'}type.addEventListener('change',teamToggle);teamToggle();
-document.querySelector('#form').addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target));if(+d.age<12||+d.age>20){alert('Возраст участников — от 12 до 20 лет');return}const a=JSON.parse(localStorage.getItem('axisStarsApplications')||'[]');a.push({...d,createdAt:new Date().toISOString()});localStorage.setItem('axisStarsApplications',JSON.stringify(a));const s=document.querySelector('#success');s.textContent='Заявка сохранена в этом браузере. Она пока не отправлена организаторам.';s.style.display='block';e.target.reset();teamToggle()});
-</script></body></html>
+const modal=document.getElementById('loginModal');
+document.getElementById('openLogin').onclick=()=>{modal.classList.add('open');modal.setAttribute('aria-hidden','false')};
+document.getElementById('closeLogin').onclick=()=>{modal.classList.remove('open');modal.setAttribute('aria-hidden','true')};
+document.getElementById('goRegister').onclick=()=>{document.getElementById('closeLogin').click();document.getElementById('register').scrollIntoView({behavior:'smooth'})};
+modal.addEventListener('click',e=>{if(e.target===modal)document.getElementById('closeLogin').click()});
+const participation=document.getElementById('participation');
+const teamField=document.getElementById('teamField');
+const teamInput=document.getElementById('team');
+function updateTeam(){const solo=participation.value==='solo';teamField.style.display=solo?'none':'grid';teamInput.required=!solo}
+participation.addEventListener('change',updateTeam);updateTeam();
+document.getElementById('registration').addEventListener('submit',e=>{
+ e.preventDefault();
+ const data=Object.fromEntries(new FormData(e.target).entries());
+ if(Number(data.age)<12||Number(data.age)>20){document.getElementById('age').setCustomValidity('Возраст участников — от 12 до 20 лет');document.getElementById('age').reportValidity();return}
+ document.getElementById('age').setCustomValidity('');
+ const saved=JSON.parse(localStorage.getItem('axisStarsDemoApplications')||'[]');
+ saved.push({...data,createdAt:new Date().toISOString()});
+ localStorage.setItem('axisStarsDemoApplications',JSON.stringify(saved));
+ const box=document.getElementById('success');
+ box.textContent='Заявка сохранена в этом браузере. Не забудь отправить её организаторам через официальную форму регистрации.';
+ box.style.display='block';e.target.reset();updateTeam();
+});
+</script>
+</body>
+</html>
