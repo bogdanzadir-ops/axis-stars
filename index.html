@@ -120,6 +120,24 @@ main{padding-block:32px 38px}
 }
 @media(max-width:390px){.site-nav{gap:7px}.brand{gap:6px;font-size:.92rem}.field:not(.full){grid-column:1/-1}.button{padding:12px 14px}.event-stat{padding:10px 7px}.stat-copy strong{font-size:.88rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+/* Full-width tournament banner */
+.hero{background:#141b30;border-bottom:2px solid #ffcb32}
+.hero:before,.hero:after{display:none}
+.hero-inner{width:min(100%,1800px);min-height:clamp(390px,44vw,660px);display:flex;align-items:flex-end;gap:0;padding:0;isolation:isolate}
+.hero-art{position:absolute;inset:0;z-index:0;display:block;margin:0;overflow:hidden}
+.hero-art img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center 66%;filter:none}
+.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,19,39,.95) 0%,rgba(16,22,46,.84) 22%,rgba(16,22,46,.45) 40%,transparent 63%),linear-gradient(0deg,rgba(13,19,39,.42),transparent 45%);pointer-events:none}
+.hero-copy{position:relative;z-index:2;width:min(47%,580px);margin-left:max(4%,calc((100% - 1180px)/2));padding:40px 0 62px}
+.hero h1{font-size:clamp(3.5rem,6.8vw,6.5rem)}
+@media(max-width:760px){
+ .hero-inner{min-height:0;display:flex;flex-direction:column;align-items:stretch}
+ .hero-art{position:relative;inset:auto;order:-1;aspect-ratio:16/9}
+ .hero-art img{width:100%;height:100%;object-fit:contain;object-position:center}
+ .hero-art:after{display:none}
+ .hero-copy{width:100%;margin:0;padding:20px 4% 33px;background:linear-gradient(115deg,#192445,#293675)}
+ .hero h1{font-size:clamp(3.1rem,12vw,5.5rem);margin:15px 0 11px}
+ .hero-copy p{margin-bottom:15px}
+}
 </style>
 </head>
 <body>
@@ -155,7 +173,7 @@ main{padding-block:32px 38px}
    <p>Командный турнир в Комрате. Собери тройку, выходи на арену и поборись за приз <strong>$100</strong>.</p>
    <div class="hero-actions"><a class="button button-gold" href="#register">Подать заявку <span aria-hidden="true">→</span></a><a class="button button-outline" href="#about">О турнире</a></div>
   </div>
-  <div class="hero-art"><div class="art-disc" aria-hidden="true"></div><div class="art-line" aria-hidden="true"></div><img src="assets/brand.webp" alt="Персонажи Brawl Stars" width="720" height="640" fetchpriority="high"></div>
+  <div class="hero-art"><img src="assets/axis-banner.jpg" alt="Персонажи Brawl Stars на красочном космическом фоне" width="1920" height="1080" fetchpriority="high"></div>
  </div>
 </section>
 <div class="wrap event-strip" aria-label="Ключевая информация">
