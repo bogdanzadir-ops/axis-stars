@@ -1,0 +1,1 @@
+window.AXIS_CONFIG={mode:"static",registrationUrl:"register/",homeUrl:"./",formspree:"https://formspree.io/f/mwlbaqgr"};
