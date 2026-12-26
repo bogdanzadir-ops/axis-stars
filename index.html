@@ -153,6 +153,12 @@ main{padding-block:32px 38px}
 .faq-answer a{color:#3159ed;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:760px){.faq-section{grid-template-columns:1fr;gap:13px;margin-top:22px}.header-inner{gap:8px}.site-nav{gap:9px}}
 @media(max-width:430px){.header-inner{padding:8px 0}.site-nav{order:2;width:100%;justify-content:space-between;margin:0}.site-nav a{font-size:.75rem}html{scroll-padding-top:105px}}
+.survey{border-top:1px solid var(--line);margin-top:19px;padding-top:18px}
+.survey h3{font-size:1.3rem;letter-spacing:-.03em;margin:4px 0}
+.survey form{display:grid;gap:11px;margin-top:14px}
+.survey[hidden],.survey form[hidden]{display:none}
+.survey-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.survey-skip{border:0;background:transparent;color:var(--muted);font-weight:750;cursor:pointer;padding:9px}
 </style>
 </head>
 <body>
@@ -240,6 +246,21 @@ main{padding-block:32px 38px}
       </div>
      </form>
    <div class="success" id="success" role="status"></div>
+   <section class="survey" id="survey" hidden aria-labelledby="survey-title">
+    <div class="eyelabel">После регистрации</div>
+    <h3 id="survey-title" tabindex="-1">Небольшой опрос</h3>
+    <p class="formnote">По желанию. Ответы отправятся организаторам вместе с игровым ником.</p>
+    <form id="survey-form" action="https://formspree.io/f/mwlbaqgr" method="POST">
+     <input type="hidden" name="submission_type" value="Опрос после регистрации">
+     <input type="hidden" name="_subject" value="AXIS STARS — Опрос">
+     <input type="hidden" name="player" id="survey-player">
+     <div class="field"><label for="survey-source">Как ты узнал о турнире?</label><select id="survey-source" name="source" required><option value="">Выбери вариант</option><option>Instagram</option><option>Telegram</option><option>Друзья или знакомые</option><option>В центре AXIS</option><option>Другой источник</option></select></div>
+     <div class="field"><label for="survey-experience">Есть опыт участия в турнирах?</label><select id="survey-experience" name="experience" required><option value="">Выбери вариант</option><option>Да</option><option>Нет, это первый турнир</option></select></div>
+     <div class="field"><label for="survey-help">Нужна помощь с подготовкой?</label><select id="survey-help" name="help" required><option value="">Выбери вариант</option><option>Да</option><option>Нет</option><option>Пока не знаю</option></select></div>
+     <div class="survey-actions"><button class="primary" type="submit">Отправить ответы</button><button class="survey-skip" type="button" id="survey-skip">Пропустить</button></div>
+    </form>
+    <div class="success" id="survey-status" role="status"></div>
+   </section>
    <p class="formnote">Данные заявки передаются через Formspree организаторам AXIS STARS для регистрации на турнир и связи с участником.</p>
   </div>
  </section>
@@ -269,6 +290,8 @@ registration.addEventListener('submit',async e=>{
  const button=registration.querySelector('button[type="submit"]');
  const box=document.getElementById('success');
  const data=new FormData(registration);
+ data.set('submission_type','Регистрация');
+ document.getElementById('survey').hidden=true;
  data.set('participation',participation.value==='solo'?'Индивидуально, нужна команда':'Есть команда');
  if(participation.value==='solo') data.delete('team');
  box.style.display='none';
@@ -279,12 +302,41 @@ registration.addEventListener('submit',async e=>{
   if(!response.ok) throw new Error('Submission failed');
   box.style.background='#e7f8ef';box.style.color='#137b4b';
   box.textContent='Заявка отправлена организаторам AXIS STARS.';
+  const survey=document.getElementById('survey');
+  document.getElementById('survey-form').reset();
+  document.getElementById('survey-player').value=String(data.get('player')||'');
+  document.getElementById('survey-status').style.display='none';
+  document.getElementById('survey-form').hidden=false;
+  survey.hidden=false;
+  document.getElementById('survey-title').focus();
   registration.reset();updateTeam();
  }catch(error){
   box.style.background='#fff0ef';box.style.color='#a32920';
   box.textContent='Не удалось отправить заявку. Проверь соединение и попробуй ещё раз.';
  }finally{
   box.style.display='block';button.disabled=false;button.textContent='Отправить заявку';
+ }
+});
+const surveyForm=document.getElementById('survey-form');
+document.getElementById('survey-skip').addEventListener('click',()=>{
+ document.getElementById('survey').hidden=true;
+});
+surveyForm.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const button=surveyForm.querySelector('button[type="submit"]');
+ const status=document.getElementById('survey-status');
+ button.disabled=true;button.textContent='Отправляем…';status.style.display='none';
+ try{
+  const response=await fetch(surveyForm.action,{method:'POST',body:new FormData(surveyForm),headers:{Accept:'application/json'}});
+  if(!response.ok)throw new Error('Submission failed');
+  surveyForm.hidden=true;
+  status.style.background='#e7f8ef';status.style.color='#137b4b';
+  status.textContent='Спасибо! Ответы отправлены.';
+ }catch(error){
+  status.style.background='#fff0ef';status.style.color='#a32920';
+  status.textContent='Не удалось отправить ответы. Попробуй ещё раз.';
+ }finally{
+  status.style.display='block';button.disabled=false;button.textContent='Отправить ответы';
  }
 });
 </script>
