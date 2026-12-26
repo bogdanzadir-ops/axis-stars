@@ -69,6 +69,37 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
 .contactlink .ui-icon{width:26px;height:26px;color:#3159ed;--icon-accent:#8d27ed}
 .contactlink b,.contactlink small{display:block}.contactlink small{color:var(--muted);overflow-wrap:anywhere;margin-top:3px}
 @media(max-width:900px){.contactgrid{grid-template-columns:1fr}}
+/* Tournament artwork and responsive landing layout */
+.hero{padding:30px 0 54px;background:radial-gradient(ellipse at 78% 50%,#7850e8 0%,transparent 42%),linear-gradient(115deg,#17234f 0%,#2541ad 48%,#5533bb 100%)}
+.hero:before{background:repeating-linear-gradient(125deg,transparent 0 46px,#ffffff0a 46px 48px,transparent 48px 90px);mask-image:none}
+.hero-layout{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:16px;min-height:390px;max-width:1320px}
+.hero-copy{padding:20px 0 18px;position:relative;z-index:2}
+.hero-kicker{display:inline-flex;align-items:center;gap:9px;border:1px solid #ffffff42;background:#ffffff12;border-radius:30px;padding:8px 13px;font-size:.75rem;font-weight:850;letter-spacing:1.4px;color:#fff}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#ffc21e;box-shadow:0 0 0 4px #ffc21e25}
+.hero h1{font-size:clamp(3.3rem,7.2vw,7rem);line-height:.92;letter-spacing:-.07em;margin:22px 0 16px;text-shadow:0 5px 0 #172149}
+.hero h1 span{color:#ffce35}
+.hero-copy p{max-width:540px;font-size:clamp(1rem,1.6vw,1.3rem);line-height:1.5;font-weight:650;color:#eef0ff;margin:0}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px}
+.hero-cta,.hero-more{display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:10px;padding:13px 19px;font-weight:900}
+.hero-cta{background:#ffcb2f;color:#20233b;box-shadow:0 4px 0 #b57712}
+.hero-cta:hover{background:#ffdc66}.hero-more{border:1px solid #ffffff55;color:white;background:#ffffff0d}.hero-more:hover{background:#ffffff20}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:23px}
+.hero-meta span{font-size:.8rem;font-weight:750;padding:6px 10px;border-radius:7px;background:#111b4c55;color:#e9edff}
+.hero-art{position:relative;display:grid;place-items:center;min-width:0;isolation:isolate}
+.art-halo{position:absolute;z-index:-1;width:82%;aspect-ratio:1;border-radius:50%;background:repeating-conic-gradient(#ffffff19 0deg 10deg,transparent 10deg 22deg);mask-image:radial-gradient(black 30%,transparent 72%)}
+.hero-art img{display:block;width:min(100%,610px);height:auto;max-height:480px;object-fit:contain;filter:drop-shadow(0 14px 15px #14184c45)}
+.highlights{position:relative;z-index:3;width:min(1320px,94%);margin:-26px auto 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.highlight-card{display:flex;align-items:flex-start;gap:14px;background:white;border:1px solid #e1e6f2;border-radius:16px;padding:19px;box-shadow:0 8px 24px #17294d12}
+.highlight-icon{width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:12px;background:#e9e5ff;color:#6538db;--icon-accent:#3159ed}
+.highlight-card:nth-child(2) .highlight-icon{background:#e0e9ff;color:#3159ed}
+.highlight-card:nth-child(3) .highlight-icon{background:#fff0bc;color:#855900}
+.highlight-icon .ui-icon{width:24px;height:24px}
+.highlight-card h2{font-size:1.12rem;margin:0 0 4px;font-weight:950}
+.highlight-card p{font-size:.88rem;line-height:1.45;margin:0;color:var(--muted)}
+.content{width:min(1320px,94%);margin:0 auto}
+.about-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,32%);align-items:center;gap:12px}
+.about-intro img{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero{padding:24px 0 44px}.hero-layout{grid-template-columns:1fr;gap:0;min-height:0}.hero-copy{padding:8px 0}.hero h1{font-size:clamp(3.3rem,13vw,5.4rem)}.hero-art img{max-height:310px;width:auto;max-width:100%}.highlights{grid-template-columns:1fr;gap:9px;margin-top:-18px}.highlight-card{padding:13px 15px}.about-intro{grid-template-columns:1fr}.about-intro img{max-width:260px;margin:auto}}
 </style>
 </head>
 <body>
@@ -95,18 +126,24 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
 </header>
 
 <section class="hero">
- <div class="hero-inner">
-  <div class="heroheading">
-   <div class="eyebrow">КОМРАТ • 27 ДЕКАБРЯ • УЧАСТИЕ БЕСПЛАТНО</div>
-   <h1>AXIS STARS</h1>
-   <p>Турнир Brawl Stars в Комрате! Собери команду из трёх игроков, выходи на арену и сражайся за приз <b>$100</b> для команды-победителя.</p>
+ <div class="hero-inner hero-layout">
+  <div class="hero-copy">
+   <div class="hero-kicker"><span class="live-dot"></span> ТУРНИР BRAWL STARS</div>
+   <h1>AXIS <span>STARS</span></h1>
+   <p>Командный турнир в Комрате. Собери тройку, выходи на арену и поборись за приз <b>$100</b>.</p>
+   <div class="hero-actions"><a class="hero-cta" href="#register">Зарегистрироваться <span aria-hidden="true">→</span></a><a class="hero-more" href="#tournament">О турнире</a></div>
+   <div class="hero-meta"><span>27 декабря · 11:00</span><span>3 на 3</span><span>Бесплатно</span></div>
   </div>
-  <div class="featuregrid">
-   <article class="feature"><div><h2>УЧАСТВУЙ</h2><p>Регистрация открыта для игроков от 12 до 20 лет. Участие полностью бесплатное.</p></div><small>27 декабря · начало в 11:00</small></article>
-   <article class="feature"><div><h2>СОРЕВНУЙСЯ</h2><p>Формат 3 на 3. Матч проходит до двух побед — покажи командную игру!</p></div><small>Место проведения: AXIS центр, Комрат</small></article>
-   <article class="feature"><div><h2>НЕТ КОМАНДЫ?</h2><p>Можно зарегистрироваться одному — организаторы соберут команду из одиночных игроков.</p><a class="featurebtn" href="#register">ЗАРЕГИСТРИРОВАТЬСЯ</a></article>
+  <div class="hero-art">
+   <div class="art-halo" aria-hidden="true"></div>
+   <img src="assets/brand.webp" alt="Персонажи Brawl Stars" width="720" height="640" fetchpriority="high">
   </div>
  </div>
+</section>
+<section class="highlights" aria-label="Участие в турнире">
+ <article class="highlight-card"><div class="highlight-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-calendar"></use></svg></div><div><h2>Участвуй</h2><p>Для игроков 12–20 лет. Вход на турнир бесплатный.</p></div></article>
+ <article class="highlight-card"><div class="highlight-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-gamepad"></use></svg></div><div><h2>Соревнуйся</h2><p>Формат 3 на 3. Матчи до двух побед.</p></div></article>
+ <article class="highlight-card"><div class="highlight-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-users"></use></svg></div><div><h2>Найди команду</h2><p>Можно зарегистрироваться одному.</p></div></article>
 </section>
 
 <div class="content">
@@ -124,8 +161,8 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
   </section>
 
   <section class="panel" id="about">
-   <h2 class="section" style="margin-bottom:8px">О турнире AXIS STARS</h2>
-   <p class="muted">AXIS STARS — турнир по Brawl Stars, который проходит в Комрате в AXIS центре. Собирай команду из трёх игроков или приходи один: если у тебя нет команды, организаторы помогут объединить одиночных участников. Участие бесплатное, а команда-победитель получит приз $100.</p>
+   <div class="about-intro"><div><h2 class="section" style="margin-bottom:8px">О турнире AXIS STARS</h2>
+   <p class="muted">AXIS STARS — турнир по Brawl Stars, который проходит в Комрате в AXIS центре. Собирай команду из трёх игроков или приходи один: если у тебя нет команды, организаторы помогут объединить одиночных участников. Участие бесплатное, а команда-победитель получит приз $100.</p></div><img src="assets/friends.webp" alt="Персонажи Brawl Stars" width="720" height="547" loading="lazy"></div>
    <div class="aboutgrid">
     <div class="aboutbox"><b><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-bolt"></use></svg> Динамичные матчи</b><p>Командный формат 3 на 3 в Brawl Stars.</p></div>
     <div class="aboutbox"><b><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-user"></use></svg> Можно одному</b><p>Нет команды — зарегистрируйся самостоятельно.</p></div>
@@ -183,7 +220,7 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
  </aside>
 </div>
 
-<footer><div class="footinner"><span>© 2026 AXIS STARS · Турнир Brawl Stars в Комрате</span><a href="#contacts">Контакты</a><span>Турнир не связан с Supercell.</span></div></footer>
+<footer><div class="footinner"><span>© 2026 AXIS STARS · Турнир Brawl Stars в Комрате</span><a href="#contacts">Контакты</a><span>Материал неофициальный и не одобрен Supercell. <a href="https://supercell.com/en/fan-content-policy/" target="_blank" rel="noopener noreferrer">Политика фан-контента</a>.</span></div></footer>
 
 <script>
 const participation=document.getElementById('participation');
