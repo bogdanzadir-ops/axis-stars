@@ -1,3 +1,0 @@
-{$PUBLIC_DOMAIN}, {$REGISTER_DOMAIN}, {$ADMIN_DOMAIN} {
-  reverse_proxy app:3000
-}
