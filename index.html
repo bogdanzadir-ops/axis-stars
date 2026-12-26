@@ -52,9 +52,33 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
 @media(max-width:900px){.content{grid-template-columns:1fr}.activity{order:2}.featuregrid{gap:15px}.feature{min-height:230px;padding:18px}.feature h2{font-size:1.15rem}.facts{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.navinner{gap:12px}.brand{font-size:.9rem}nav{gap:12px;font-size:.72rem}nav a{height:62px}.loginbtn{margin-left:auto;padding:10px 12px}.hero{padding:36px 0 60px}.featuregrid{grid-template-columns:1fr;max-width:390px}.feature{min-height:185px;transform:none!important}.heroheading p{font-size:.94rem}.content{margin-top:-18px}.panel{padding:17px}.facts{grid-template-columns:1fr 1fr}.aboutgrid{grid-template-columns:1fr}.registerbox{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.rules{grid-template-columns:1fr}}
 @media(max-width:390px){nav{gap:8px}.brandmark{width:31px;height:31px}.brand{font-size:.8rem}.facts{grid-template-columns:1fr}}
+/* AXIS STARS icons */
+.icon-sprite{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.ui-icon{display:inline-block;width:1.3em;height:1.3em;flex:none;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.icon-fill{fill:currentColor;fill-opacity:.12}
+.icon-accent{stroke:var(--icon-accent,currentColor);stroke-width:2}
+.fact .label,.aboutbox b{display:flex;align-items:center;gap:8px}
+.fact .label .ui-icon{width:20px;height:20px;--icon-accent:#ffc21e}
+.fact.highlight .label .ui-icon{--icon-accent:#3159ed}
+.activityicon{color:#e5eaff;--icon-accent:#ffc21e}
+.activityicon .ui-icon{width:23px;height:23px}
+.aboutbox .ui-icon{width:22px;height:22px;color:#3159ed;--icon-accent:#8d27ed}
+.close .ui-icon{width:17px;height:17px}
 </style>
 </head>
 <body>
+<svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+ <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3" class="icon-fill"/><path d="M7 3v4m10-4v4M3 10h18"/><path d="M8 14h3m3 0h2m-8 3h3" class="icon-accent"/></symbol>
+ <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" class="icon-fill"/><circle cx="12" cy="10" r="2.8" class="icon-accent"/></symbol>
+ <symbol id="icon-gamepad" viewBox="0 0 24 24"><path d="M7 7h10c2.5 0 4 2.1 4.6 5l1 5c.4 2-1.6 3.5-3.3 2.3L15.5 16h-7l-3.8 3.3c-1.7 1.2-3.7-.3-3.3-2.3l1-5C3 9.1 4.5 7 7 7Z" class="icon-fill"/><path d="M7.5 10v5m-2.5-2.5h5"/><path d="M16 11h.1m2.4 2.5h.1" class="icon-accent"/></symbol>
+ <symbol id="icon-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" class="icon-fill"/><path d="M2.5 20v-2a6.5 6.5 0 0 1 13 0v2Z" class="icon-fill"/><path d="M16 5a3.2 3.2 0 0 1 0 6.3m1.5 2.5a5.5 5.5 0 0 1 4 5.2v1" class="icon-accent"/></symbol>
+ <symbol id="icon-handshake" viewBox="0 0 24 24"><path d="m2 9 3-4 4 2 3-1 4 1 3-2 3 4-3 6-4 4c-1 1-2 .8-3 0l-7-6Z" class="icon-fill"/><path d="m9 7-3 4 2 1 4-3 6 5m-8 2 3 3m0-6 4 4"/><path d="m2 9 3 2m17-2-3 2" class="icon-accent"/></symbol>
+ <symbol id="icon-trophy" viewBox="0 0 24 24"><path d="M7 3h10v6a5 5 0 0 1-10 0Z" class="icon-fill"/><path d="M7 5H3v3a4 4 0 0 0 4 4m10-7h4v3a4 4 0 0 1-4 4m-5 2v4m-5 3h10m-8-3h6"/><path d="m12 5 .8 1.7 1.9.3-1.4 1.3.3 1.9L12 9.3l-1.6.9.3-1.9L9.3 7l1.9-.3Z" class="icon-accent"/></symbol>
+ <symbol id="icon-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-7Z" class="icon-fill"/><path d="m13 2-2 10h5" class="icon-accent"/></symbol>
+ <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="10" cy="7.5" r="3.5" class="icon-fill"/><path d="M3 20v-2a7 7 0 0 1 13-3" class="icon-fill"/><path d="M19 13v7m-3.5-3.5h7" class="icon-accent"/></symbol>
+ <symbol id="icon-ticket" viewBox="0 0 24 24"><path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4Z" class="icon-fill"/><path d="M15 6v2m0 3v2m0 3v2"/><path d="m7 12 2 2 3-4" class="icon-accent"/></symbol>
+ <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
 <header class="topbar">
  <div class="navinner">
   <a class="brand" href="#"><span class="brandmark">AX</span><span>AXIS STARS</span></a>
@@ -83,12 +107,12 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
   <section class="panel" id="tournament">
    <div class="panelhead"><div><h2 class="section">Информация о турнире</h2><div class="muted">Всё самое важное перед регистрацией</div></div><span class="status">УЧАСТИЕ БЕСПЛАТНО</span></div>
    <div class="facts">
-    <div class="fact"><div class="label">📅 КОГДА</div><strong>27 декабря</strong><p>Воскресенье, начало в 11:00</p></div>
-    <div class="fact"><div class="label">📍 ГДЕ</div><strong>AXIS центр</strong><p>Комрат</p></div>
-    <div class="fact"><div class="label">🎮 ИГРА</div><strong>3 на 3</strong><p>Brawl Stars · матч до двух побед</p></div>
-    <div class="fact"><div class="label">👥 КТО МОЖЕТ ИГРАТЬ</div><strong>12–20 лет</strong><p>Участие бесплатное</p></div>
-    <div class="fact"><div class="label">🤝 НЕТ КОМАНДЫ?</div><strong>Можно одному</strong><p>Соберём команду из одиночных игроков</p></div>
-    <div class="fact highlight"><div class="label">🏆 ПРИЗ</div><strong style="font-size:2rem">$100</strong><p>Команде-победителю</p></div>
+    <div class="fact"><div class="label"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-calendar"></use></svg> КОГДА</div><strong>27 декабря</strong><p>Воскресенье, начало в 11:00</p></div>
+    <div class="fact"><div class="label"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-pin"></use></svg> ГДЕ</div><strong>AXIS центр</strong><p>Комрат</p></div>
+    <div class="fact"><div class="label"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-gamepad"></use></svg> ИГРА</div><strong>3 на 3</strong><p>Brawl Stars · матч до двух побед</p></div>
+    <div class="fact"><div class="label"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-users"></use></svg> КТО МОЖЕТ ИГРАТЬ</div><strong>12–20 лет</strong><p>Участие бесплатное</p></div>
+    <div class="fact"><div class="label"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-handshake"></use></svg> НЕТ КОМАНДЫ?</div><strong>Можно одному</strong><p>Соберём команду из одиночных игроков</p></div>
+    <div class="fact highlight"><div class="label"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-trophy"></use></svg> ПРИЗ</div><strong style="font-size:2rem">$100</strong><p>Команде-победителю</p></div>
    </div>
   </section>
 
@@ -96,9 +120,9 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
    <h2 class="section" style="margin-bottom:8px">О турнире AXIS STARS</h2>
    <p class="muted">AXIS STARS — турнир по Brawl Stars, который проходит в Комрате в AXIS центре. Собирай команду из трёх игроков или приходи один: если у тебя нет команды, организаторы помогут объединить одиночных участников. Участие бесплатное, а команда-победитель получит приз $100.</p>
    <div class="aboutgrid">
-    <div class="aboutbox"><b>⚡ Динамичные матчи</b><p>Командный формат 3 на 3 в Brawl Stars.</p></div>
-    <div class="aboutbox"><b>🙌 Можно одному</b><p>Нет команды — зарегистрируйся самостоятельно.</p></div>
-    <div class="aboutbox"><b>🏆 Приз победителям</b><p>$100 команде, которая выиграет турнир.</p></div>
+    <div class="aboutbox"><b><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-bolt"></use></svg> Динамичные матчи</b><p>Командный формат 3 на 3 в Brawl Stars.</p></div>
+    <div class="aboutbox"><b><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-user"></use></svg> Можно одному</b><p>Нет команды — зарегистрируйся самостоятельно.</p></div>
+    <div class="aboutbox"><b><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-trophy"></use></svg> Приз победителям</b><p>$100 команде, которая выиграет турнир.</p></div>
    </div>
   </section>
 
@@ -135,11 +159,11 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
 
  <aside class="activity">
   <h2>AXIS STARS</h2><div class="muted">Главное о событии</div>
-  <div class="activityitem"><div class="activityicon">📅</div><div><b>27 декабря, воскресенье</b><small>Начало в 11:00</small></div></div>
-  <div class="activityitem"><div class="activityicon">📍</div><div><b>AXIS центр</b><small>Комрат</small></div></div>
-  <div class="activityitem"><div class="activityicon">🏆</div><div><b>Приз — $100</b><small>Команде-победителю</small></div></div>
-  <div class="activityitem"><div class="activityicon">🎮</div><div><b>Brawl Stars 3 на 3</b><small>Матч до двух побед</small></div></div>
-  <div class="activityitem"><div class="activityicon">🆓</div><div><b>Бесплатное участие</b><small>Возраст 12–20 лет</small></div></div>
+  <div class="activityitem"><div class="activityicon"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-calendar"></use></svg></div><div><b>27 декабря, воскресенье</b><small>Начало в 11:00</small></div></div>
+  <div class="activityitem"><div class="activityicon"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-pin"></use></svg></div><div><b>AXIS центр</b><small>Комрат</small></div></div>
+  <div class="activityitem"><div class="activityicon"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-trophy"></use></svg></div><div><b>Приз — $100</b><small>Команде-победителю</small></div></div>
+  <div class="activityitem"><div class="activityicon"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-gamepad"></use></svg></div><div><b>Brawl Stars 3 на 3</b><small>Матч до двух побед</small></div></div>
+  <div class="activityitem"><div class="activityicon"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-ticket"></use></svg></div><div><b>Бесплатное участие</b><small>Возраст 12–20 лет</small></div></div>
  </aside>
 </div>
 
@@ -147,7 +171,7 @@ footer{background:#20283e;color:#bdc6d8;margin-top:40px;padding:27px 3%;font-siz
 
 <div class="modal" id="loginModal" aria-hidden="true">
  <div class="modalcard">
-  <button class="close" id="closeLogin" aria-label="Закрыть">✕</button>
+  <button class="close" id="closeLogin" aria-label="Закрыть"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-close"></use></svg></button>
   <h2>Вход участника</h2><p class="muted">На этом сайте регистрация аккаунтов не подключена.</p>
   <p class="formnote">Чтобы записаться на турнир, используй форму «Зарегистрироваться» на странице.</p>
   <button class="primary" id="goRegister" style="width:100%;margin-top:12px">Перейти к регистрации</button>
