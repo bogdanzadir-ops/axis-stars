@@ -139,6 +139,20 @@ main{padding-block:32px 38px}
  .hero-copy p{margin-bottom:15px}
 }
 .map-link{display:inline-block;color:#3159ed;font-size:.75rem;font-weight:800;margin-top:4px;text-decoration:underline;text-underline-offset:2px}.map-link:hover{color:#213eb4}
+.faq-section{display:grid;grid-template-columns:.75fr 1.25fr;gap:25px;margin-top:32px;align-items:start}
+.faq-heading h2{font-size:clamp(1.65rem,3vw,2.55rem);line-height:1.1;letter-spacing:-.045em;margin:0;font-weight:950}
+.faq-heading p{color:var(--muted);line-height:1.55;margin:9px 0 0}
+.faq-list{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 5px 20px #2032540b;overflow:hidden}
+.faq-list details+details{border-top:1px solid var(--line)}
+.faq-list summary{list-style:none;cursor:pointer;padding:16px 19px;font-weight:850;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";display:grid;place-items:center;flex:none;width:25px;height:25px;border-radius:8px;background:#e9eeff;color:#3159ed;font-size:1.2rem;line-height:1}
+.faq-list details[open] summary:after{content:"−";background:#3159ed;color:white}
+.faq-list summary:focus-visible{outline:3px solid #6491ff;outline-offset:-3px}
+.faq-answer{padding:0 19px 17px;color:var(--muted);font-size:.93rem;line-height:1.55}
+.faq-answer a{color:#3159ed;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:760px){.faq-section{grid-template-columns:1fr;gap:13px;margin-top:22px}.header-inner{gap:8px}.site-nav{gap:9px}}
+@media(max-width:430px){.header-inner{padding:8px 0}.site-nav{order:2;width:100%;justify-content:space-between;margin:0}.site-nav a{font-size:.75rem}html{scroll-padding-top:105px}}
 </style>
 </head>
 <body>
@@ -162,7 +176,7 @@ main{padding-block:32px 38px}
 <header class="site-header">
  <div class="wrap header-inner">
   <a class="brand" href="#" aria-label="AXIS STARS, главная"><span class="brand-emblem" aria-hidden="true">AX</span><span class="brand-name">AXIS <span>STARS</span></span></a>
-  <nav class="site-nav" aria-label="Основная навигация"><a href="#about">О турнире</a><a href="#rules">Правила</a><a href="#register">Заявка</a></nav>
+  <nav class="site-nav" aria-label="Основная навигация"><a href="#about">О турнире</a><a href="#rules">Правила</a><a href="#faq">FAQ</a><a href="#register">Заявка</a></nav>
   <a class="nav-cta" href="#register">Регистрация</a>
  </div>
 </header>
@@ -199,6 +213,17 @@ main{padding-block:32px 38px}
    <article class="rule-card"><div class="rule-icon"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-ticket"></use></svg></div><h3>Бесплатно</h3><p>Участие в турнире не требует оплаты.</p></article>
    <article class="rule-card"><div class="rule-icon"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-gamepad"></use></svg></div><h3>Матчи</h3><p>Команды 3 на 3 играют до двух побед.</p></article>
    <article class="rule-card"><div class="rule-icon"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-handshake"></use></svg></div><h3>Без команды</h3><p>Можно зарегистрироваться одному и получить команду.</p></article>
+  </div>
+ </section>
+ <section id="faq" class="faq-section">
+  <div class="faq-heading"><div class="eyelabel">Помощь</div><h2>Частые вопросы</h2><p>Ответы на вопросы об участии в AXIS STARS.</p></div>
+  <div class="faq-list">
+   <details open><summary>Как зарегистрироваться?</summary><div class="faq-answer">Нажми «Подать заявку», укажи игровой ник, возраст и контакт для связи. Если у тебя есть команда, добавь её название.</div></details>
+   <details><summary>Можно прийти без команды?</summary><div class="faq-answer">Да. В форме выбери «Я один — нужна команда». Организаторы помогут объединить игроков в команды.</div></details>
+   <details><summary>Кто может участвовать?</summary><div class="faq-answer">Игроки от 12 до 20 лет. Участие бесплатное.</div></details>
+   <details><summary>Как проходят матчи?</summary><div class="faq-answer">Команды играют 3 на 3. Матч продолжается до двух побед.</div></details>
+   <details><summary>Когда и где турнир?</summary><div class="faq-answer">27 декабря, начало в 11:00. AXIS центр, Комрат. <a href="https://www.google.com/maps/search/?api=1&amp;query=AXIS+Center+Ostrovschi+2+Comrat+Moldova" target="_blank" rel="noopener noreferrer">Открыть Google Maps ↗</a></div></details>
+   <details><summary>Какой приз?</summary><div class="faq-answer">Команда-победитель получит $100.</div></details>
   </div>
  </section>
  <section id="register" class="register-section">
